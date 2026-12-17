@@ -279,9 +279,9 @@
       var segmentEnd = Math.min(nextMidnight, endTime);
 
       // Sunday = 0, Saturday = 6.
-      if (day !== 0 && day !== 6) {
+     // if (day !== 0 && day !== 6) {
         total += segmentEnd - cursor;
-      }
+     // }
 
       cursor = segmentEnd;
     }
